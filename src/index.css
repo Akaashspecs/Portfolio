@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+.tahoma-font {
+  font-family: Tahoma, Geneva, sans-serif;
+}
+
+@keyframes moveOneWay {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(240px); /* moves almost till end inside 230px box */
+  }
+}
+
+.animate-move-oneway {
+  animation: moveOneWay 2s linear 10;
+}
+
+@keyframes fadeMove {
+  0% {
+    opacity: 0;
+    transform: translateX(0);
+  }
+  20% {
+    opacity: 1; /* fade in */
+  }
+  80% {
+    opacity: 1; /* stay visible */
+  }
+  100% {
+    opacity: 0; /* fade out */
+    transform: translateX(0);
+  }
+}
+
+.animate-fade-move {
+  animation: fadeMove 6s ease-in-out forwards;
+}
+
+.text-soft-shadow {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+@theme {
+  --color-blue-660: oklch(51.7% 0.244 263.628);
+  --color-blue-450: oklch(66.5% 0.1895 257.2195);
+}
